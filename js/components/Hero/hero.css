@@ -1,0 +1,190 @@
+.hero{
+    color: var(--text-color);
+    display: flex;
+    font-family: poppins;
+    padding: 0 30px;
+    gap: 20px;
+    margin-bottom: 50px;
+    overflow: hidden;
+}
+.hero::after{
+    content: "";
+    background: var(--hero-glow);
+    position: absolute;
+    top: -210px;
+    left: 25%;
+    width: 50%;
+    height: 100%;
+    scale: 1.5;
+    z-index: -200;
+    border-radius: 100%;
+    filter: blur(30px);
+    overflow: hidden;
+    animation: pulse 10s infinite ease-in-out;
+}
+/* .hero::before{
+    content: "";
+    background: blue;
+    position: absolute;
+    top: 100px;
+    left: 25%;
+    width: 50%;
+    height: 100%;
+    z-index: -200;
+    border-radius: 100%;
+} */
+
+.textSec p{
+    color: var(--text-color);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-family: satoshi-medium;
+}
+.textSec h1{
+    color: var(--text-color);
+    font-size: 50px;
+    font-family: satoshi-bold;
+}
+
+.textSec .description{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.textSec .description span{
+    font-family: poppins;
+    font-weight: lighter;
+    color: grey;
+    letter-spacing: normal;
+    font-size: 12px;
+}
+
+.button-container{
+    display: flex;
+    gap: 10px;
+    padding-top: 30px;
+    align-items: center;
+    width: 100%;
+    font-family: satoshi-bold;
+  
+}
+.stats-container{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+/* styling for hero image */
+
+
+@media (max-width: 953px) {
+ .hero{
+    display: flex;
+    flex-direction: column; 
+    text-align: center;   
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}  
+.hero::after{
+    height: 30%;
+    position: absolute;
+    top: 30px;
+}
+.textSec h1{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.textSec p{
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+.textSec{
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 70%;
+}
+.image p{
+ font-size: 70%;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+     padding-top: 5px;
+}
+.stats-container{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    margin-left: 0;
+}
+
+}
+@media (max-width: 685px) {
+.textSec{
+    width: 80%;
+}
+.texSec h1{
+    font-size: 35px;
+}
+}
+@media (max-width: 500px) {
+    .textSec h1{
+        font-size: 35px;
+    }
+    .textSec p{
+        font-size: 12px;
+    }
+    .textSec{
+        width: 90%;
+    }
+}
+@media (max-width: 414px) {
+     .textSec{
+        width: 100%;
+    }
+    .textSec h1{
+        font-size: 30px;
+    }
+    .textSec p{
+        font-size: 10px;
+    }
+}
+
+@media (min-width: 954px) {
+    .hero::after{
+    position: absolute;
+    top: -90px;
+    left: 25%;
+    width: 50%;
+    height: 40%;
+    z-index: -200;
+}
+  }
+
+
+  @media (min-width: 1204px) {
+.textSec h1{
+    font-size: 370%;
+}
+.textSec .description{
+    font-size: 100%;
+    width: 80%;
+}
+  }
+
+  @media (min-width: 1273px) {
+.hero{
+    padding: 0 50px;
+}  
+}
+
+@media (min-width: 1800px) {
+ .hero::after{
+ display: none;
+ }
+}

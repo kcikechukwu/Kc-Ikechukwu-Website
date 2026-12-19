@@ -1,0 +1,282 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--header-color);
+  color: var(--text-color);
+  padding: 40px 70px;
+  width: 100%;
+  backdrop-filter: blur(10px);
+  font-family: satoshi-medium;
+  position: fixed;
+  z-index: 500;
+}
+
+header .nav-links ul {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+header .logo {
+  font-size: 200%;
+  font-weight: bolder;
+  font-family: satoshi-bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+header .logoContainer{
+   background:#151a2e;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  width: 50px;
+  color: var(--brand-color);
+}
+
+header .logoText{
+  font-size: 30px;
+}
+
+header .nav-links a {
+  /* font-weight: bolder;
+  font-size: 85%;
+  letter-spacing: 1px; */
+
+  background: rgba(254, 254, 255, 0.023);
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+  text-decoration: none; 
+  display: inline-block; 
+  transition: scale 0.3s ease, box-shadow 0.3s ease, color 0.3s ease; 
+  font-family: satoshi-bold;
+}
+
+ header .nav-links a:hover{
+    color: white;
+    border: 1px solid var(--brand-color);
+  }
+
+header .ctaMenuCon{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-direction: row-reverse;
+  }
+
+header .ctaMenuCon svg{
+  display: none;
+  padding: 10px;
+  width: 50px;
+  height: 50px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  background: rgba(17, 17, 27, 0.199);
+  border-radius: 999px;
+  }
+
+  header .ctaMenuCon svg:hover{
+   border-radius: 999px;
+   background-color: rgba(255, 255, 255, 0.127);
+  }
+
+@media (max-width: 460px) {
+  header .logo {
+  font-size: 150%;
+}
+header{
+  padding: 40px 30px;
+}
+ }
+
+@media (max-width: 543px) {
+  header .logo span{
+  font-size: 80%;
+}
+ }
+
+@media (max-width: 610px) {
+  header {
+    display: flex;
+    gap: 10px;
+  }
+
+ header .logo {
+    display: flex;
+    align-self: flex-start;
+  }
+
+ header .nav-links a{
+ font-size: 80%;
+}
+}
+
+@media (min-width: 1044px) {
+ header .nav-links a{
+  font-size: 90%;
+  letter-spacing: 1px;
+ }
+}
+
+@media (min-width: 1500px) {
+ header{
+  max-width: 80%;
+  border-radius: 100px;
+ }
+}
+
+@media (min-width: 1900px) {
+ header{
+  max-width: 60%;
+ }
+}
+
+@media (min-width: 2500px) {
+ header{
+  max-width: 50%;
+ }
+}
+
+@media (max-width: 1208px) {
+ header .nav-links{
+ display: none;
+ }
+
+ header .ctaMenuCon svg{
+  display: flex;
+  }
+}
+
+@media (max-width: 696px) {
+ header .cta-btns{
+ display: none;
+ }
+}
+
+
+
+
+/* SideNav Styling */
+aside{
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  z-index: 502;
+  display: none;
+  flex-direction: column;
+  align-items: start;
+  background-color: var(--background-color);
+  height: 100vh;
+  width: 30%;
+  padding: 80px 0 0 30px;
+  font-family: satoshi-medium;
+  gap: 15px;
+  animation: rightSlide 1s ease-in-out;
+  overflow-y: auto;
+  }
+
+aside .nav-links ul{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: start;
+  }
+
+  aside .nav-links ul a{
+  /* color: var(--text-color);
+  letter-spacing: 2px;
+  font-size: 13px; */
+
+  background: rgba(254, 254, 255, 0.023);
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+  text-decoration: none; 
+  display: inline-block; 
+  transition: scale 0.3s ease, box-shadow 0.3s ease, color 0.3s ease; 
+  font-family: satoshi-bold;
+  }
+
+  aside .nav-links a:hover{
+    color: white;
+    border: 1px solid var(--brand-color);
+  }
+
+  aside .cta-btns ul{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  }
+
+  
+
+  .asideBlurBg{
+   position: fixed;
+   top: 0px;
+   height: 100vh;
+   width: 100%;
+   z-index: 501;
+   backdrop-filter: blur(10px);
+   display: none;
+  }
+
+  aside .close-icon{
+   position: absolute;
+   top: 20px;
+   right: 20px;
+   color: var(--text-color);
+   border: 2px solid rgba(255, 255, 255, 0.1);
+   background: rgba(17, 17, 27, 0.199);
+   height: 30px;
+   width: 30px;
+   border-radius: 999px;
+  }
+
+  aside .close-icon:hover{
+   border-radius: 999px;
+   background-color: rgba(255, 255, 255, 0.127);
+  }
+
+  .homeCta{
+    padding-right: 50px;
+  }
+
+
+  @media (max-width: 726px) {
+    aside {
+    width: 40%;  
+    }
+  }
+
+  @media (max-width: 540px) {
+    aside {
+    width: 50%;  
+    }
+  }
+
+  @media (max-width: 409px) {
+    aside {
+    width: 60%;  
+    }
+  }
+
+  @media (max-width: 333px) {
+    aside {
+    width: 70%;  
+    }
+  }
+
+  @media (max-width: 286px) {
+    aside {
+    width: 90%;  
+    }
+  }

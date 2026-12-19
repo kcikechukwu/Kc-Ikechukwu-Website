@@ -1,0 +1,14 @@
+:root{
+   --header-color:#1316246c;
+   --background-color: #080a12;
+   --text-color:  #dde1e7;
+   --brand-color: rgba(167, 36, 255, 0.66);
+   --hero-glow: rgba(167, 139, 250, 0.126);
+   --sideNav-bgColor: #151a2e;
+ 
+   /* body grid lines */
+    --line-color: rgba(255,255,255,0.03); /* line color + opacity */
+    --gap-x: 50px;  /* space between VERTICAL lines - smaller = more lines */
+    --gap-y: 50px;  /* space between HORIZONTAL lines */
+}
+

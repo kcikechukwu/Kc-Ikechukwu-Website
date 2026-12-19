@@ -1,0 +1,24 @@
+@font-face {
+    font-family: montserrat;
+    src: url(../assets/fonts/Montserrat/Montserrat-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: poppins;
+    src: url(../assets/fonts/Poppins/Poppins-Medium.ttf);
+}
+
+@font-face {
+    font-family: google;
+    src: url(../assets/fonts/Google-Sans/GoogleSans_17pt-Medium.ttf);
+}
+
+@font-face{
+    font-family: satoshi-bold;
+    src: url(../assets/fonts/Satoshi/Satoshi-Black.ttf);
+}
+
+@font-face{
+    font-family: satoshi-medium;
+    src: url(../assets/fonts/Satoshi/Satoshi-Medium.ttf);
+}

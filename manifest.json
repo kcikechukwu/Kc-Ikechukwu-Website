@@ -1,0 +1,24 @@
+{
+  "name": "Kc Ikechukwu | Web Developer & Gospel Hip-Hop Artist",
+  "short_name": "Kc Ikechukwu",
+  "description": "Official website of Kc Ikechukwu - Web developer and gospel hip-hop artist from Enugu, Nigeria.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080a12",
+  "theme_color": "#080a12",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./assets/images/hero/kc-ikechukwu.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/images/hero/kc-ikechukwu.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

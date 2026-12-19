@@ -1,0 +1,136 @@
+.ctaSection {
+  margin: 0 50px;
+  padding: 70px 30px;
+  border: 1px solid;
+  border-radius: 25px;
+  background-color: #0b0d16;
+  font-family: poppins;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 0 20px var(--brand-color), 0 0 15px rgb(255, 153, 0);
+}
+
+
+/* linear-gradient(120deg, var(--brand-color), rgb(255, 153, 0)) */
+.ctaSection h2 {
+  color: white;
+  font-size: 26px;
+}
+
+.ctaSection p {
+  margin: 12px 0 22px;
+  color: hsla(0, 0%, 100%, 0.45);
+  font-size: 15px;
+  width: 50%;
+}
+
+.ctaSection .badge span{
+    font-family: satoshi-medium;
+    font-size: 12px;
+    letter-spacing: 0;
+}
+
+.ctaSection .ctaSectionBtnContainer{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.ctaSection .socialIcons{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+gap: 15px;
+}
+
+.ctaSection .socialIcons a{
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  background: rgba(17, 17, 27, 0.199);
+  border-radius: 9999px;
+  isolation: isolate;
+  transition: scale 0.3s ease, box-shadow 0.3s ease, color 0.3s ease; /* Smooth animation */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 5px;
+ box-shadow: 0 0 10px 0.3px var(--brand-color), 0 0 10px 0.3px rgb(255, 153, 0);
+}
+  
+.ctaSection .socialIcons a:hover{
+  scale: 1.1;
+  color: #ffffff;
+}
+
+@media (max-width: 550px) {
+  .ctaSection {
+    margin: 0 25px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+@media (max-width: 760px) {
+  .ctaSection p{
+    width: 80%;
+    font-size: 15px;
+  }
+}
+
+@media(max-width: 600px){
+  .ctaSection .socialIcons{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+}
+
+@media (max-width: 500px) {
+  .ctaSection .ctaSectionBtnContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ctaSection h2 {
+  font-size: 23px;
+}
+.ctaSection p{
+    width: 80%;
+    font-size: 14px;
+  }
+.ctaSection .badge span{
+    font-size: 12px;
+}
+
+.ctaSection .ctaSectionBtnContainer a{
+  font-size: 13px;
+}
+
+.ctaSection .socialIcons a{
+  width: 30px;
+  height: 30px;
+  padding: 0.5;
+}
+}
+
+@media (max-width: 389px) {
+
+  .ctaSection .ctaSectionBtnContainer a{
+  font-size: 10px;
+}
+
+.ctaSection h2 {
+  font-size: 17px;
+}
+.ctaSection p{
+    width: 80%;
+    font-size: 9px;
+  }
+.ctaSection .badge span{
+    font-size: 9px;
+}
+}

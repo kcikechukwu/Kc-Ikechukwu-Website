@@ -1,0 +1,23 @@
+.stats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.stats h2 {
+  font-size: 180%;
+  background: linear-gradient(120deg, var(--brand-color), rgb(255, 153, 0));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+   font-family: satoshi-bold;
+}
+.stats p {
+  font-size: 60%;
+}
+
+@media (max-width: 413px) {
+.stats h2{
+  font-size: 150%;
+}
+}

@@ -1,0 +1,48 @@
+.serviceSection{
+padding: 60px 50px;
+font-family: poppins;
+border-top: 1px solid gray;
+border-bottom: 1px solid gray;
+}
+.serviceCardsContainer{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr; 
+    gap: 20px;
+}
+
+.servicesHeading {
+  margin-bottom: 30px;
+}
+
+.servicesHeading h2 {
+  color: white;
+  font-size: 28px;
+}
+
+.servicesHeading p {
+  margin-top: 10px;
+  color: hsla(0, 0%, 100%, 0.45);
+  font-size: 15px;
+}
+
+@media (max-width: 990px) {
+    .serviceCardsContainer{
+    display: grid;
+    grid-template-columns: 2fr 2fr; 
+}
+
+.serviceCardsContainer h2{
+font-size: 14px;
+}
+
+.serviceCardsContainer p{
+font-size: 12px;
+}
+}
+
+ @media (max-width: 550px) {
+    .serviceCardsContainer{
+    display: grid;
+    grid-template-columns: 2fr; 
+}
+} 

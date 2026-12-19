@@ -1,0 +1,65 @@
+
+.brandBtn {
+  position: relative; /* Required so absolute positioning on ::before works relative to the button */
+  /* border: 2px solid rgba(255, 255, 255, 0.1); */
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  color: #dae1ec;
+  isolation: isolate;
+  text-decoration: none; /* Removes the default anchor tag underline */
+  display: inline-flex; /* Helps anchor tags respect padding and transform scaling */
+  align-items: center;
+  transition: scale 0.3s ease, box-shadow 0.3s ease, color 0.3s ease; /* Smooth animation */
+  box-shadow: 0 0 20px -1px var(--brand-color);
+  font-family: satoshi-bold;
+  gap: 4px;
+}
+
+/* Glow and scale effects on hover */
+.brandBtn:hover {
+  scale: 1.1;
+  color: #ffffff; /* Brightens the text color when hovered */
+  /* Adds a primary outer glow */
+}
+
+/* Background blur element for a deep neon glow effect */
+.brandBtn::after{
+  content: "";
+  position: absolute;
+  inset: 0; /* Changed from 50px to 0 to align perfectly with the button borders */
+  border-radius: 999px; /* Matches the button's border radius */
+  background: linear-gradient(120deg, var(--brand-color), rgb(255, 153, 0));
+  opacity: 1;
+  transition: opacity 0.3s ease; /* Smoothly fades the background glow in/out */
+  z-index: -10;
+  background-size: 200% 100%;
+}
+
+/* Activates the background blur on hover */
+.brandBtn:hover::before {
+  opacity: 2; /* Changed from 2000 (invalid) to a standard opacity range between 0 and 1 */
+  filter: blur(7px); /* Creates the soft light scatter */
+}
+
+
+@media (max-width: 712px) {
+  .brandBtn{
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 609px) {
+  .brandBtn{
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 1282px) {
+.brandBtn{
+     font-size: 100%;
+ }
+}
+
+

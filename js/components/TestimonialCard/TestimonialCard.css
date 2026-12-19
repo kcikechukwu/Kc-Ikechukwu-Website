@@ -1,0 +1,51 @@
+.testimonialCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 25px;
+  min-height: 240px;
+  padding: 30px;
+  border: 1px solid hsla(0, 0%, 100%, 0.08);
+  border-radius: 25px;
+  background-color: #0b0d16;
+  font-family: inherit;
+  transition: transform 1s ease, box-shadow 1s ease;
+}
+
+.testimonialCard:hover{
+box-shadow: 0 0 20px var(--brand-color), 0 0 15px rgb(255, 153, 0);
+transform: translateY(-20px);
+}
+
+.testimonialStars {
+  display: flex;
+  gap: 5px;
+}
+
+.testimonialStars svg {
+  width: 18px;
+  height: 18px;
+  fill: rgb(255, 153, 0);
+  filter:
+   drop-shadow(0 0 10px  rgb(255, 153, 0))
+   drop-shadow(0 0 10px  rgb(255, 153, 0));
+}
+
+
+.testimonialText {
+  color: hsla(0, 0%, 100%, 0.65);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.testimonialPerson footer:first-child {
+  color: white;
+  font-size: 15px;
+}
+
+.testimonialPerson footer:last-child{
+  margin-top: 5px;
+  color: hsla(0, 0%, 100%, 0.45);
+  font-size: 12px;
+}
+
