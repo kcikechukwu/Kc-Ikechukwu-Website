@@ -7,8 +7,7 @@ export function portfolioSection({
     ContentDescriptionCard2,
     ContentDescriptionCard3,
     ContentDescriptionCard4,
-    ContentDescriptionCard5,
-    ContentDescriptionCard6
+    ContentDescriptionCard5
 }={}) {
     return `
 <section class="portfolioSection" id="projects">
@@ -32,7 +31,6 @@ export function portfolioSection({
         ${ContentDescriptionCard(ContentDescriptionCard3)}
         ${ContentDescriptionCard(ContentDescriptionCard4)}
         ${ContentDescriptionCard(ContentDescriptionCard5)}
-        ${ContentDescriptionCard(ContentDescriptionCard6)}
     </div>
 
 </section>
