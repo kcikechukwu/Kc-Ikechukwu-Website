@@ -168,7 +168,7 @@ export function Home() {
           pText:
             "An e-market landing page for shoemix that sells shoes. it shows shoes in stock, prices, contact details and location, so customers can shop and reach the store easily",
           button: {
-         url: "https://shoemix.netlify.app",
+         url: "https://shoemix.vercel.app",
          className: "btn-contentDescription",
          content: `View Live Project ↗`,
        } 
@@ -201,7 +201,7 @@ export function Home() {
           pText:
             "An e-market landing page for shoemix that sells shoes. it shows shoes in stock, prices, contact details and location, so customers can shop and reach the store easily",
           button: {
-         url: "https://shoemix.netlify.app",
+         url: "https://shoemix.vercel.app",
          className: "btn-contentDescription",
          content: `View Live Project ↗`,
        } 
