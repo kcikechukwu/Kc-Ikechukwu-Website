@@ -203,20 +203,7 @@ export function Home() {
         
      })}
 
-     <section class="faqSection" id="faqs">
-       <div class="faqHeading">
-         <h2>Frequently Asked Questions</h2>
-         <p>Quick answers about Kc Ikechukwu, his work, and his background.</p>
-       </div>
-       <div class="faqItems">
-         <details><summary>Who is Kc Ikechukwu?</summary><p>Kc Ikechukwu, whose full name is Kenechukwu Ikechukwu, was born on 21 May 2009 in Enugu, Nigeria. He is a web developer, content creator, and gospel hip-hop artist.</p></details>
-         <details><summary>What does Kc mean in Kc Ikechukwu?</summary><p>Kc stands for Kenechukwu, which means Thank God in Igbo.</p></details>
-         <details><summary>When was Kc Ikechukwu born?</summary><p>Kc Ikechukwu was born on 21 May 2009.</p></details>
-         <details><summary>Who trained Kc Ikechukwu?</summary><p>Kc Ikechukwu was trained by Sir Truth Obichukwu Chinemerem, who is still his guide and role model.</p></details>
-         <details><summary>What does Kc Ikechukwu do?</summary><p>Kc Ikechukwu builds modern full-stack websites for businesses and creators, shares what he learns about web development, and makes gospel hip-hop music.</p></details>
-         <details><summary>Where is Kc Ikechukwu from?</summary><p>Kc Ikechukwu is from Enugu, Nigeria.</p></details>
-       </div>
-     </section>
+
 
      ${testimonialsSection({
          Testimonial1: {
