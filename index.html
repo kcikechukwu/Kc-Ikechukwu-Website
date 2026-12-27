@@ -152,7 +152,77 @@
 
 <body>
 
-  <div id="app"></div>
+  <div id="app">
+    <style>
+      .portfolio-prerender{max-width:1120px;margin:0 auto;padding:32px 22px;color:#f5f5f7;font:16px/1.7 system-ui,sans-serif}
+      .portfolio-prerender a{color:#c4a1ff}
+      .portfolio-prerender section{padding:28px 0;border-bottom:1px solid #30313b}
+      .portfolio-prerender h1,.portfolio-prerender h2{line-height:1.2}
+      .portfolio-prerender h1{font-size:clamp(2rem,6vw,3.5rem)}
+      .portfolio-prerender h2{font-size:1.6rem}
+      .portfolio-prerender .eyebrow{letter-spacing:.12em;text-transform:uppercase;color:#c4a1ff;font-size:.8rem;font-weight:700}
+      .portfolio-prerender .project{margin:18px 0}
+      .portfolio-prerender .project h3{margin-bottom:4px}
+    </style>
+    <div class="portfolio-prerender">
+      <header>
+        <p class="eyebrow">Kc Ikechukwu — Official Website</p>
+        <h1>Kc Ikechukwu</h1>
+        <p>Web developer and Gospel Hip-Hop artist from Enugu, Nigeria.</p>
+        <p>I build modern, full-stack websites for businesses, creators, and brands, and I make Gospel Hip-Hop music.</p>
+        <p><a href="#projects">Explore my projects</a> · <a href="#contact">Contact me</a></p>
+      </header>
+      <main>
+        <section id="about">
+          <h2>About Kc Ikechukwu</h2>
+          <p>Kc Ikechukwu is a web developer, content creator, and Gospel Hip-Hop artist based in Enugu, Nigeria. He builds modern websites for businesses, creators, and brands, sharing what he learns about web development, technology, and creative work.</p>
+        </section>
+        <section id="services">
+          <h2>Services and areas of work</h2>
+          <ul>
+            <li><strong>Web development:</strong> modern, responsive websites with frontend and backend functionality.</li>
+            <li><strong>Brand websites:</strong> personal and business websites that present a brand, its work, and its story.</li>
+            <li><strong>Content creation:</strong> educational content about coding, AI, and building projects.</li>
+            <li><strong>Gospel Hip-Hop:</strong> original music focused on faith, real life, and personal growth.</li>
+            <li><strong>Collaborations:</strong> creative and development projects with businesses, creators, developers, and artists.</li>
+          </ul>
+        </section>
+        <section id="projects">
+          <h2>Selected web development projects</h2>
+          <article class="project">
+            <h3>Joyce Make-Up Studio</h3>
+            <p>A business website presenting the studio, its makeup work, and services.</p>
+            <a href="https://joycemakeupstudio.netlify.app/">Visit Joyce Make-Up Studio</a>
+          </article>
+          <article class="project">
+            <h3>Learnix</h3>
+            <p>An e-learning landing page introducing tutors, ratings, and contact information.</p>
+            <a href="https://learn1x.netlify.app/">Visit Learnix</a>
+          </article>
+          <article class="project">
+            <h3>Shoemix</h3>
+            <p>An online shoe-store landing page presenting products, prices, and store contact information.</p>
+            <a href="https://shoemix.vercel.app/">Visit Shoemix</a>
+          </article>
+          <article class="project">
+            <h3>Mac Studio</h3>
+            <p>A portfolio website for a media production company, showcasing its work and contact information.</p>
+            <a href="https://macstudios.netlify.app/">Visit Mac Studio</a>
+          </article>
+        </section>
+        <section id="music">
+          <h2>Gospel Hip-Hop</h2>
+          <p>Kc Ikechukwu writes and records Gospel Hip-Hop about faith, real life, and growth, using music to share the Gospel.</p>
+        </section>
+        <section id="contact">
+          <h2>Contact and collaborations</h2>
+          <p>For website projects, creative collaborations, and other enquiries, connect with Kc Ikechukwu through his online profiles.</p>
+          <p><a href="https://github.com/kcikechukwu">GitHub</a> · <a href="https://www.linkedin.com/in/kcikechukwu">LinkedIn</a> · <a href="https://www.instagram.com/kc.ikchukwu">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=100082920341963">Facebook</a></p>
+        </section>
+      </main>
+      <footer><p>© 2026 Kc Ikechukwu. All rights reserved.</p></footer>
+    </div>
+  </div>
   <script type="module" src="./js/app.js"></script>
 
 </body>
