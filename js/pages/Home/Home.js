@@ -141,6 +141,7 @@ export function Home() {
      ${portfolioSection({
         ContentDescriptionCard1: {
           imageUrl: "./assets/images/portfolio/joyce-makeup-studio-by-kc-ikechukwu.png",
+          imageAlt: "Joyce Make-Up Studio website project preview",
           h1Text: "Joyce Make-Up Studio",
           pText:
             "A business portfolio built for joyce Make-Up Studio to display their work, services and story. Designed to help clients see their makeup work and book them easily.",
@@ -153,6 +154,7 @@ export function Home() {
           },
         ContentDescriptionCard2: {
           imageUrl: "./assets/images/portfolio/learnix-elearning-by-kc-ikechukwu.png",
+          imageAlt: "Learnix e-learning website project preview",
           h1Text: "Learnix",
           pText:
             "An e-Learning landing page for Learnix. it gives an overview of tutors, ratings, and contact information, so students can find the right tutor and get started.",
@@ -164,6 +166,7 @@ export function Home() {
           },
         ContentDescriptionCard3: {
           imageUrl: "./assets/images/portfolio/shoemix-online-store-by-kc-ikechukwu.png",
+          imageAlt: "Shoemix online store website project preview",
           h1Text: "Shoemix",
           pText:
             "An e-market landing page for shoemix that sells shoes. it shows shoes in stock, prices, contact details and location, so customers can shop and reach the store easily",
@@ -175,6 +178,7 @@ export function Home() {
           },
         ContentDescriptionCard4: {
           imageUrl: "./assets/images/portfolio/mac-studio-portfolio-by-kc-ikechukwu.png",
+          imageAlt: "Mac Studio media portfolio website project preview",
           h1Text: "Mac Studio",
           pText:
             "A portfolio for Mac studio, a media production company. Built to show clients their projects, about the team, and contact info - all in one place.",
@@ -186,6 +190,7 @@ export function Home() {
           },
         ContentDescriptionCard5: {
           imageUrl: "./assets/images/portfolio/kc-ikechukwu-official-website.png",
+          imageAlt: "Kc Ikechukwu official portfolio website preview",
           h1Text: "Kc Ikechukwu",
           pText:
             "My official personal website. Built to own my name on Google and bring everything together - my web projects, my content, and my gospel hip-hop - in one place.",
@@ -195,17 +200,7 @@ export function Home() {
          content: `View Live Project ↗`,
        } 
           },
-        ContentDescriptionCard6: {
-          imageUrl: "./assets/images/portfolio/shoemix-online-store-by-kc-ikechukwu.png",
-          h1Text: "Shoemix",
-          pText:
-            "An e-market landing page for shoemix that sells shoes. it shows shoes in stock, prices, contact details and location, so customers can shop and reach the store easily",
-          button: {
-         url: "https://shoemix.vercel.app",
-         className: "btn-contentDescription",
-         content: `View Live Project ↗`,
-       } 
-        },
+        
      })}
 
      ${testimonialsSection({
